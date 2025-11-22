@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prasanna Luitel - prasannaCode</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: white;
+            color: #333;
+            line-height: 1.7;
+        }
+
+    
+        .navbar {
+            background-color: #e60000;
+            padding: 18px 30px;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .navbar .brand {
+            color: white;
+            font-size: 26px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        .navbar .menu {
+            display: flex;
+            list-style: none;
+        }
+        .navbar .menu li { margin-left: 30px; }
+        .navbar .menu a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+        .navbar .menu a:hover { opacity: 0.8; }
+
+        
+        .hamburger {
+            display: none;
+            cursor: pointer;
+        }
+        .hamburger span {
+            width: 28px;
+            height: 3px;
+            background: white;
+            display: block;
+            margin: 5px;
+            border-radius: 3px;
+        }
+
+        
+        section {
+            padding: 120px 20px;
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #home {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixlib=rb-4.0.3&auto=format&fit=crop&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+        #home h1 { font-size: 48px; margin-bottom: 20px; }
+        #home p { font-size: 22px; }
+
+        h2 {
+            font-size: 38px;
+            margin-bottom: 35px;
+            color: #e60000;
+        }
+
+        .content {
+            max-width: 800px;
+            font-size: 18px;
+        }
+
+        
+        #contact { background-color: #f9f9f9; }
+        .contact-info {
+            margin-top: 25px;
+            font-size: 20px;
+        }
+        .contact-info a {
+            color: #e60000;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .contact-info a:hover { text-decoration: underline; }
+
+        
+        @media (max-width: 768px) {
+            .navbar .menu {
+                position: fixed;
+                top: 70px;
+                left: -100%;
+                width: 100%;
+                height: 100vh;
+                background: #e60000;
+                flex-direction: column;
+                justify-content: start;
+                padding-top: 60px;
+                transition: 0.4s;
+            }
+            .navbar .menu.active { left: 0; }
+            .navbar .menu li { margin: 25px 0; }
+            .navbar .menu a { font-size: 24px; }
+            .hamburger { display: block; }
+
+            #home h1 { font-size: 36px; }
+            #home p { font-size: 19px; }
+            section { padding: 100px 15px; }
+            h2 { font-size: 32px; }
+        }
+    </style>
+</head>
+<body>
+
+
+    <nav class="navbar">
+        <a href="#" class="brand">prasannaCode</a>
+        <ul class="menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#experiences">Experiences</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    
+    <section id="home">
+        <h1>Hello! I am Prasanna Luitel</h1>
+        <p>I am a Student and I am 15 years old.<br>I love doing Coding.</p>
+    </section>
+
+    
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="content">
+            <p>Hi! I'm Prasanna Luitel, a 15 year old student who loves coding and designing. I’m currently learning JavaScript and enjoy building projects that help me improve my skills.</p>
+            <br>
+            <p>I started coding on my own by watching YouTube tutorials, experimenting, and creating small projects. Now, I’m focused on growing as a developer and exploring new technologies.</p>
+        </div>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <div class="content">
+            <p>I am currently a Grade 11 student with a strong interest in science and leadership. Throughout my school years, I served as the class monitor, took part in various competitions, and maintained top academic performance.</p>
+            <br>
+            <p>I was also highly active in sports, where I frequently secured first position. My passion for science and learning continues to drive me today.</p>
+        </div>
+    </section>
+
+    
+    <section id="experiences">
+        <h2>Experiences</h2>
+        <div class="content">
+            <p>I have taken part in several learning programs to grow my technical skills. I completed a certified <strong>JavaScript Bootcamp</strong>, a <strong>Robotics Bootcamp</strong>, and training in <strong>Microsoft Office tools</strong>.</p>
+            <br>
+            <p>During school, I also achieved <strong>1st place in the Science Exhibition in Grade 10</strong>, which strengthened my interest in science and technology.</p>
+        </div>
+    </section>
+
+    
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <div class="content">
+            <p>Feel free to reach out! I'm always excited to connect and collaborate.</p>
+            <div class="contact-info">
+                <p>Email: <a href="mailto:prasannaluitel7@gmail.com">prasannaluitel7@gmail.com</a></p>
+                <p>Phone: <a href="tel:+9779807064208">+977 9807064208</a></p>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function toggleMenu() {
+            document.querySelector('.menu').classList.toggle('active');
+        }
+        document.querySelectorAll('.menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.querySelector('.menu').classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
